@@ -6,3 +6,13 @@ h1 {
     text-align: center;
     
 }
+
+button{
+    text-transform: uppercase;
+    background-color: rgb(245, 239, 233);
+}
+
+button:hover {
+    padding: 3px; 
+    width: auto;
+}
